@@ -18,9 +18,8 @@ After completing my master's degree, I worked as a wireless communications engin
 Besides work, I'm a huge music fan. I have played guitar and bass and performed as a vocalist for years, participating in more than 100 performances. If you are interested in my work or share the same hobby, please do not hesitate to reach out to me.
 
 ## Research Interests
-- AI for wireless communications
-- Machine learning
-
+- Site-specific learning
+- Agentic AI for wireless communication
 {% include_relative _includes/publications.md %}
 
 {% include_relative _includes/services.md %}
